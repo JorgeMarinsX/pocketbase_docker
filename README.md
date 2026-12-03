@@ -1,6 +1,6 @@
 # PocketBase Docker
 
-Latest pocketbase: **v0.42.3** (linux/amd64 binary in this repo).
+Latest pocketbase: **v0.43.0** (linux/amd64 binary in this repo).
 
 Packages the `pocketbase` binary into an image on GitHub Container Registry (GHCR), deployed as a Portainer stack behind Traefik.
 
